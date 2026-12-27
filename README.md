@@ -120,3 +120,4 @@ Windows 10 or 11 x64, an Intel or AMD processor and a DirectX 11 / 12 capable GP
 </p>
 
 <p align="center"><sub>Attic Mobile Legends · full build · updated 26.12.2026</sub></p>
+<p align="center"><sub>Attic Mobile Legends · full build · updated 26.12.2026</sub></p>
